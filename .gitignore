@@ -1,0 +1,11 @@
+# Python Virtual Environment
+venv/
+__pycache__/
+
+# TensorFlow and Keras models
+*.h5
+*.keras
+
+# Large Data Folders
+data_raw/
+data_preprocessed/
